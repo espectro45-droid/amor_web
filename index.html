@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Fondo auroras realistas -->
+<div class="fondo"></div>
+
+<!-- Lluvia de estrellas -->
+<div class="estrellas"></div>
+
+<!-- Mensaje inicial -->
+<div class="mensaje" id="mensaje">
+    <div class="corazon-texto">❤️</div>
+    <h1>Te amo con la fuerza de 1000 soles</h1>
+
+    <button class="panda" onclick="mostrarCorazon()">
+        🐼<br>Continuar
+    </button>
+</div>
+
+<!-- Escena final -->
+<div class="escena-final" id="escenaFinal">
+    <canvas id="canvas"></canvas>
+
+    <div class="poema">
+        <p>
+            Tu piel clara brilla<br>
+            como nieve bajo la aurora,<br>
+            tus ojos marrones<br>
+            guardan la calma del universo.
+        </p>
+        <p>
+            Siempre te comparo con la luna,<br>
+            porque iluminas mis noches,<br>
+            sin hacer ruido,<br>
+            sin pedir nada,<br>
+            solo estando.
+        </p>
+    </div>
+</div>
+
+<audio id="musica" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/30/audio_8c64d45a7f.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
